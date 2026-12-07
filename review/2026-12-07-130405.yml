@@ -1,0 +1,41 @@
+# Delete an entry under "new" to reject that paper.
+# Delete an entry under "hide" to keep that preprint visible.
+# Edits to fields are ignored; make content edits in the local app.
+new:
+- doi: 10.31234/f8cnw
+  title: Generating and Sharing Synthetic Neuroimaging Data - Ethical, Legal, and Technical Considerations
+  year: 2026
+  publication_date: '2026-12-04'
+  publication_name: null
+  publication_type: preprint
+  is_preprint: true
+  volume: null
+  page_range: null
+  authors:
+  - name: Jwa, Anita
+  - name: Eklund, Anders
+  - name: Poldrack, Russell A.
+  identifiers: {}
+  links: {}
+  oa_url: https://doi.org/10.31234/f8cnw_v1
+  citation: Jwa A, Eklund A, Poldrack RA. [Generating and Sharing Synthetic Neuroimaging Data - Ethical, Legal, and Technical Considerations](https://doi.org/10.31234/f8cnw).
+- doi: 10.1038/s41593-026-02495-7
+  title: How causal perspectives can inform neuroscience data analysis
+  year: 2026
+  publication_date: null
+  publication_name: Nature neuroscience
+  publication_type: journal-article
+  is_preprint: false
+  volume: '29'
+  page_range: 2901-2912
+  authors:
+  - name: Bridgeford, Eric W
+  - name: Caffo, Brian
+  - name: Mathur, Maya B
+  - name: Poldrack, Russell A
+  identifiers:
+    pmid: '43120071'
+  links: {}
+  oa_url: null
+  citation: Bridgeford EW, Caffo B, Mathur MB, Poldrack RA. [How causal perspectives can inform neuroscience data analysis](https://doi.org/10.1038/s41593-026-02495-7). Nature neuroscience, *29*, 2901-2912.
+hide: []
