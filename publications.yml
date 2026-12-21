@@ -776,6 +776,34 @@ publications:
   links: {}
   oa_url: https://doi.org/10.1177/0271678x261490245
   citation: 'Ganz M, Norgaard M, Pernet C, Matheson GJ, Galassi A, Ceballos E, Bilgel M, Eierud C, Gonzalez-Escamilla G, Wighton P, Markiewicz CJ, Hardcastle N, Buckholtz J, Blair R, Greve DN, Thomas AG, Poldrack RA, Calhoun V, Innis RB, Knudsen GM. [Building an open infrastructure for molecular neuroimaging: Standards and tools from the OpenNeuroPET initiative](https://doi.org/10.1177/0271678x261490245). Journal of Cerebral Blood Flow & Metabolism, 271678X261490245.'
+- doi: 10.64898/2026.12.13.26370370
+  title: A cortical signature of hypertensive pregnancy in the infant brain
+  year: 2026
+  publication_date: '2026-12-15'
+  publication_name: medRxiv
+  publication_type: preprint
+  is_preprint: true
+  volume: null
+  page_range: null
+  authors:
+  - name: Giampetruzzi, Eugenia
+  - name: Grimsrud, Gracie J.
+  - name: Bahk, Jean R.
+  - name: Antonacci, Chase
+  - name: Sevchik, Brooke L.
+  - name: Meisler, Steven L.
+  - name: Ricard, Jocelyn A.
+  - name: Lima, Louise G.
+  - name: Garlepp, Vanessa
+  - name: Coleman, Todd
+  - name: Maric, Ivanka
+  - name: Shaw, Gary M.
+  - name: Poldrack, Russell A.
+  - name: Gotlib, Ian H.
+  identifiers: {}
+  links: {}
+  oa_url: https://doi.org/10.64898/2026.12.13.26370370
+  citation: Giampetruzzi E, Grimsrud GJ, Bahk JR, Antonacci C, Sevchik BL, Meisler SL, Ricard JA, Lima LG, Garlepp V, Coleman T, Maric I, Shaw GM, Poldrack RA, Gotlib IH. [A cortical signature of hypertensive pregnancy in the infant brain](https://doi.org/10.64898/2026.12.13.26370370). medRxiv (preprint).
 - doi: 10.31234/osf.io/7c8ap_v1
   title: Diagnostic scoring choices change the prevalence and correlates of mental illness in the ABCD Study
   year: 2026
@@ -1087,6 +1115,24 @@ publications:
   links: {}
   oa_url: https://doi.org/10.64898/2026.07.21.739899
   citation: Ricard JA, Antonacci C, Reyes G, Giampetruzzi E, Ramduny J, Grimsrud G, Ellwood-Lowe M, Poldrack RA. [Area-level context and functional brain organization across the lifespan](https://doi.org/10.64898/2026.07.21.739899). openRxiv.
+- doi: 10.31234/osf.io/cah5t_v1
+  title: How to Use AI to Deliver Scientific Rigor at Scale
+  year: 2026
+  publication_date: '2026-12-02'
+  publication_name: PsyArXiv (OSF Preprints)
+  publication_type: preprint
+  is_preprint: true
+  volume: null
+  page_range: null
+  authors:
+  - name: Shackman, Alexander J.
+  - name: Adolphs, Ralph
+  - name: Poldrack, Russell A.
+  - name: Fox, Andrew S.
+  identifiers: {}
+  links: {}
+  oa_url: https://doi.org/10.31234/osf.io/cah5t_v1
+  citation: Shackman AJ, Adolphs R, Poldrack RA, Fox AS. [How to Use AI to Deliver Scientific Rigor at Scale](https://doi.org/10.31234/osf.io/cah5t_v1). PsyArXiv (OSF Preprints) (preprint).
 - doi: 10.48550/arxiv.2606.05405
   title: Agents' Last Exam
   year: 2026
