@@ -543,8 +543,8 @@ publications:
   publication_name: Nat Hum Behav
   publication_type: journal-article
   is_preprint: false
-  volume: null
-  page_range: null
+  volume: '10'
+  page_range: 2479-2501
   authors:
   - name: Bagautdinova J
   - name: Shafiei G
@@ -573,7 +573,7 @@ publications:
     pmcid: PMC13662668
   links: {}
   oa_url: https://doi.org/10.1038/s41562-026-02559-5
-  citation: Bagautdinova J, Shafiei G, Luo AC, Pecsok MK, Salo T, Alexander-Bloch AF, Bassett DS, Gardner ME, Gur RE, Gur RC, ..., Satterthwaite TD. [Anatomical white matter tracts span the cortical hierarchy to support cognitive diversity.](https://doi.org/10.1038/s41562-026-02559-5) Nat Hum Behav.
+  citation: Bagautdinova J, Shafiei G, Luo AC, Pecsok MK, Salo T, Alexander-Bloch AF, Bassett DS, Gardner ME, Gur RE, Gur RC, ..., Satterthwaite TD. [Anatomical white matter tracts span the cortical hierarchy to support cognitive diversity.](https://doi.org/10.1038/s41562-026-02559-5) Nat Hum Behav, *10*, 2479-2501.
 - doi: 10.1016/j.biopsych.2026.08.001
   title: Selection Biases in Precision Psychiatric Neuroimaging
   year: 2026
@@ -969,7 +969,7 @@ publications:
   - name: Mellor, David
   identifiers: {}
   links: {}
-  oa_url: https://doi.org/10.7554/elife.112683
+  oa_url: https://doi.org/10.7554/elife.112683.2
   citation: 'Moher D, Cobey KD, Brown AN, Armond ACV, Cenci MS, Chan L, Fox SH, Gambelli L, Halas M, Hoffman M, ..., Mellor D. [Responsible Research Assessment of Faculty: maximizing quality, transparency, and trustworthiness of scientific research in Research-Performing Organizations](https://doi.org/10.7554/elife.112683). eLife (preprint).'
 - doi: 10.1007/s11229-026-05801-9
   title: Understanding, prediction, and compression
@@ -10722,7 +10722,7 @@ publications:
     pmid: '20600962'
     pmcid: PMC2930099
   links: {}
-  oa_url: https://doi.org/10.1016/j.neuroimage.2010.06.062
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2930099/
   citation: Congdon E, Mumford JA, Cohen JR, Galvan A, Aron AR, Xue G, Miller E, Poldrack RA. [Engagement of large-scale networks is related to individual differences in inhibitory control](https://doi.org/10.1016/j.neuroimage.2010.06.062). NeuroImage, *53*, 653-663.
 - doi: 10.1016/j.neuron.2010.10.007
   title: Neurocognitive Phenotypes and Genetic Dissection of Disorders of Brain and Behavior
@@ -10969,7 +10969,7 @@ publications:
   identifiers:
     pmid: '19747552'
   links: {}
-  oa_url: https://doi.org/10.1016/j.neuroimage.2009.08.065
+  oa_url: https://scholarship.libraries.rutgers.edu/esploro/outputs/journalArticle/Six-problems-for-causal-inference-from/991031902803804646
   citation: Ramsey JD, Hanson SJ, Hanson C, Halchenko YO, Poldrack RA, Glymour C. [Six problems for causal inference from fMRI](https://doi.org/10.1016/j.neuroimage.2009.08.065). NeuroImage, *49*, 1545-1558.
 - doi: 10.1126/scitranslmed.3001344
   title: "Altered Functional Connectivity in Frontal Lobe Circuits Is Associated with Variation in the Autism Risk Gene\n            <i>CNTNAP2</i>"
